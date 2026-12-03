@@ -1,20 +1,20 @@
 ### Joas METTE
 
-Ingénieur informaticien, spécialisé en bases de données, systèmes et réseaux. Basé à Bangui (République centrafricaine).
+Ingénieur informaticien : développement logiciel, bases de données, systèmes et réseaux. Basé à Bangui (République centrafricaine).
 
 Depuis 2017, je travaille sur des systèmes d'information dans des contextes où les données sont sensibles : ONG internationales (NRC, MSF), administration publique (Ministère des Finances et du Budget, Autorité Nationale des Élections) et production de documents d'identité (SEDOSEC). En parallèle, j'enseigne les bases de données, les réseaux, la programmation, les systèmes d'exploitation et l'algorithmique.
 
 **Domaines**
 
+- Développement logiciel : analyse et conception (UML, Merise), architecture en couches, code testé ; Python, JavaScript, C++, PHP, VB.NET ; applications web (Flask, Laravel, React) et de bureau (Electron, WinDev)
 - Bases de données : conception (Merise, UML) et administration sous SQL Server, MySQL/MariaDB et Access
 - Systèmes et réseaux : Windows, Linux, TCP/IP, switchs, routeurs, points d'accès
 - Sécurité des SI : comptes utilisateurs, droits d'accès, bonnes pratiques
-- Développement : Python, C++, JavaScript/React, PHP/Laravel, VB.NET
 - Données sensibles : dossiers patients, fichiers électoraux, données biométriques
 
-**En ce moment**
+**Projet phare**
 
-Je m'intéresse aux systèmes RAG (Retrieval-Augmented Generation) : faire répondre un modèle de langage à partir de documents internes, en local, sans que les données sortent de l'infrastructure. Mes projets sur ce sujet seront publiés ici.
+**[assistant-dette-rag](https://github.com/joasmette/assistant-dette-rag)** : un assistant RAG 100 % local qui répond aux questions sur le rapport public de la dette de la RCA, en citant la page de chaque chiffre. Il combine une recherche hybride (BM25 + embeddings), une architecture en ports et adaptateurs documentée par des ADR et une évaluation chiffrée (15/15 bonnes pages, 14/15 bons chiffres). [Démonstration](https://joasmette.github.io/rag-dette.html)
 
 **Parcours**
 
