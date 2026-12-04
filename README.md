@@ -6,7 +6,7 @@ Depuis 2017, je travaille sur des systèmes d'information dans des contextes où
 
 **Domaines**
 
-- Développement logiciel : analyse et conception (UML, Merise), architecture en couches, code testé ; Python, JavaScript, C++, PHP, VB.NET ; applications web (Flask, Laravel, React) et de bureau (Electron, WinDev)
+- Développement logiciel : analyse et conception (UML, Merise), architecture en couches, code testé ; Python, JavaScript, C++, PHP, VB.NET ; applications web (Node.js, React, Flask, Laravel) et de bureau (Electron, WinDev)
 - Bases de données : conception (Merise, UML) et administration sous SQL Server, MySQL/MariaDB et Access
 - Systèmes et réseaux : Windows, Linux, TCP/IP, switchs, routeurs, points d'accès
 - Sécurité des SI : comptes utilisateurs, droits d'accès, bonnes pratiques
